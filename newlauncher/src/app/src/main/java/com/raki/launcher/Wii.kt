@@ -42,7 +42,7 @@ fun wiiOptions(c: Context): Map<String, String> {
         "dolphin_efb_scaled_copy" to "ON",
         "dolphin_skip_dupe_frames" to "OFF",
         "dolphin_texture_cache_accuracy" to wiiGet(c, "accuracy", "Fast"),
-        "dolphin_shader_compilation_mode" to if (wiiGet(c, "shadermode", "sync") == "async") "a-sync Skip Rendering" else "sync",
+        "dolphin_shader_compilation_mode" to if (wiiGet(c, "shadermode", "sync") == "sync") "sync" else "a-sync Skip Rendering",
         "dolphin_fastmem" to if (wiiGet(c, "fastmem", "false") == "true") "ON" else "OFF",
         "dolphin_cpu_core" to wiiGet(c, "cpu", "JITARM64"),
         "dolphin_mixer_rate" to wiiGet(c, "rate", "48000"),

@@ -139,7 +139,7 @@ class WiiGameActivity : ComponentActivity() {
             game.getGLRetroEvents().collect { if (it is GLRetroView.GLRetroEvents.FrameRendered) frames++ }
         }
         val tick = Handler(Looper.getMainLooper())
-        var last = android.os.SystemClock.elapsedRealtime()
+        var last = android.os.SystemClock elapsedRealtime()
         tick.postDelayed(object : Runnable {
             override fun run() {
                 val now = android.os.SystemClock.elapsedRealtime()
